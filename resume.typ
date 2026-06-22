@@ -65,7 +65,7 @@ _Praktikant_ #h(1fr) Apr 2019 - Apr 2019 \
 #header("Projekte")
 
 *Head Coach - NFL Fantasy Manager* #h(1fr) #link("https://head-coach.io")[head-coach.io] \
-_C\# (.NET, EF Core, Microsoft Identity), Python (Flask), TypeScript (Vite, React, ShadCN, TailwindCSS), MySQL, Docker, GitHub Actions_ \
+_C\# (ASP.NET Core, EF Core, Microsoft Identity), Python (Flask), TypeScript (Vite, React, ShadCN, TailwindCSS), MySQL, Docker, GitHub Actions_ \
 Fantasy-Manager-Spiel basierend auf Echtzeit-Daten der NFL (American Football). \
 #v(-1mm)
 - Entwicklung einer mehrschichtigen Backend-Architektur mit sicherer Authentifizierung sowie separaten Services für kontinuierliche NFL-Datenabfragen.
