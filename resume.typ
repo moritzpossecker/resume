@@ -18,7 +18,7 @@
 #align(center)[
   #text(size: 24pt, smallcaps("Moritz Poßecker")) \
   #v(2pt)
-  Leipzig · moritzpossecker\@gmail.com · +49 15734314446 · #link("https://github.com/moritzpossecker")[github.com/moritzpossecker] \
+  Leipzig · moritzpossecker\@proton.me · +49 15734314446 · #link("https://moritzpossecker.github.io")[moritzpossecker.github.io] \
 ]
 
 #header("Bildungsweg")
